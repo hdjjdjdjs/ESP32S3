@@ -94,7 +94,7 @@ static int ble_gap_init(void)
     {
         ESP_LOGE(TAG, "Failed to set device apperance,error code: %d", rc);
         return rc;
-    }
+    }  
     return rc;
 }
 
